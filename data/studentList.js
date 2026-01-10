@@ -6,3 +6,6 @@ const studentList = [
   "한주원", "오수빈", "권민서", "황우진", "안소희", 
   "송준영", "전채원"
 ];
+
+// export
+export default studentList
