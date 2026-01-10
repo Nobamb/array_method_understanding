@@ -9,7 +9,7 @@ const studentListMaxIndex = studentList.length -1
 // 새로운 명단 지정
 let newStudentList = []
 // 배열 양늘리기
-newStudentList.length = studentListMaxIndex
+newStudentList.length = studentListMaxIndex + 1
 
 // studentList map을 통해 지정
 studentList.map((element, idx) => {
